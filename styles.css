@@ -1,0 +1,105 @@
+@import url("https://fonts.google.com/specimen/Outfit");
+:root {
+  --Blue-500: hsl(215, 51%, 70%);
+  --Cyan-400: hsl(178, 100%, 50%);
+  --Blue-950-main-bg: hsl(217, 54%, 11%);
+  --Blue-900-card-bg: hsl(216, 50%, 16%);
+  --Blue-800-line: hsl(215, 32%, 27%);
+  --White: hsl(0, 0%, 100%);
+}
+
+body {
+  background-color: var(--Blue-950-main-bg);
+  font-family: "Outfit", sans-serif;
+  color: var(--White);
+}
+.card {
+  background-color: var(--Blue-900-card-bg);
+  border-radius: 10px;
+  padding: 20px;
+  width: 300px;
+  margin: 100px auto;
+}
+.card img {
+  border-radius: 10px;
+  width: 100%;
+}
+.card img:hover {
+  cursor: pointer;
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}
+/* something might need to be here */
+h3 {
+  font-weight: 600;
+  color: var(--White);
+}
+h3:hover {
+  color: var(--Cyan-400);
+  cursor: pointer;
+}
+p {
+  color: var(--Blue-500);
+  font-weight: 300;
+  font-size: 18px;
+}
+.card-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.card-details .price {
+  display: flex;
+  align-items: center;
+}
+.card-details .price img {
+  width: 20px;
+  margin-right: 5px;
+}
+.price span {
+  color: var(--Cyan-400);
+  font-weight: 700;
+}
+.card-details .time-left {
+  display: flex;
+  align-items: center;
+}
+.card-details .time-left img {
+  width: 20px;
+  margin-right: 5px;
+}
+.time-left span {
+  color: var(--Blue-500);
+  font-weight: 300;
+}
+.card-creator {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+}
+.card-creator img {
+  width: 40px;
+  border-radius: 50%;
+  border: 2px solid var(--White);
+  margin-right: 10px;
+}
+.card-creator .creator-name {
+  color: var(--White);
+}
+.card-creator .creator-name:hover {
+  color: var(--Cyan-400);
+  cursor: pointer;
+}
+
+hr {
+  border: 1px solid var(--Blue-800-line);
+  margin: 20px 0;
+}
+
+.attribution {
+  font-size: 11px;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
